@@ -1,0 +1,14 @@
+# Changelog
+
+## 1.0.0 (2026-12-24)
+
+First release.
+
+- Show designer: timeline with 8 tracks, drag and drop, copy and paste, undo and redo, snap, zoom, live preview of the sky
+- 15 effects, 6 included shows, export and import as text
+- Start by hand, by command, with a countdown, on a schedule, and at midnight on New Year's Eve with a configurable time zone
+- Countdown and message on every screen, with the name of the place
+- Shows run from one shared clock, late joiners enter at the right position
+- Player settings for detail, flashes, sound and countdown
+- Optional rocket for players
+- Qbox, QBCore, ESX and standalone. English, Italian, Arabic

@@ -1,0 +1,2 @@
+/* The second poster font: Cyrillic, Greek, Vietnamese and the few Latin letters that Rakkas does not have. Loaded only when a text needs it. */
+@font-face { font-family: 'Vollkorn'; src: url('../fonts/vollkorn-900.woff2') format('woff2'); font-weight: 900; font-display: block; }
