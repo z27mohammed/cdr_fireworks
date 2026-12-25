@@ -13,6 +13,8 @@ Works on Qbox, QBCore, ESX and without a framework. No dependencies, no database
 
 *UI renders: English and Arabic.*
 
+**Something for the other 364 days?** Cedar Arcade is our paid arcade: 8 original games on cabinets you place, with tickets and tournaments. [Play 2 of them in your browser](https://z27mohammed.github.io/cedar-demos/arcade/).
+
 ## Install
 **[Download cdr_fireworks.zip](https://github.com/z27mohammed/cdr_fireworks/releases/latest/download/cdr_fireworks.zip)** and unpack it.
 
