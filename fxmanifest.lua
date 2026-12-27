@@ -5,7 +5,7 @@ lua54 'yes'
 name 'cdr_fireworks'
 author 'Cedar Scripts'
 description 'Firework show designer: timeline editor with live preview, synchronised shows, countdown, schedule. Qbox / QBCore / ESX / standalone. EN / IT / AR (RTL). Support: discord.gg/N7MJxzhPAS'
-version '1.0.0'
+version '1.0.1'
 license 'MIT'
 
 shared_scripts {

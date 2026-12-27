@@ -18,7 +18,7 @@
   "untitled": "Untitled show",
   "changed": "Changed",
   "own": "Yours",
-  "cue_count": "{n} effects",
+  "cue_count": "Effects: {n}",
   "restore": "Restore original",
   "import": "Import",
   "export": "Export",

@@ -1,5 +1,5 @@
 # cdr_fireworks: free FiveM firework show designer with New Year countdown
-> **v1.0.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
+> **v1.0.1, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
 
 **[▶ Watch a show and build your own in the browser](https://z27mohammed.github.io/cedar-demos/fireworks/)**, nothing to install.
 

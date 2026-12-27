@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- A show with one effect no longer says "1 effects"
+- While you set launch points, the notice no longer covers the key help
+
 ## 1.0.0 (2026-12-24)
 
 First release.

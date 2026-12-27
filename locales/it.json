@@ -18,7 +18,7 @@
   "untitled": "Spettacolo senza nome",
   "changed": "Modificato",
   "own": "Tuo",
-  "cue_count": "{n} effetti",
+  "cue_count": "Effetti: {n}",
   "restore": "Ripristina originale",
   "import": "Importa",
   "export": "Esporta",
