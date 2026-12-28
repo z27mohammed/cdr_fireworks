@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (2026-12-28)
+
+- Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale` or `Config.Locale`, for example `"de"` or `"pt-br"`
+- Decimal numbers in the designer are written the way the language does it: 0.25 s or 0,25 s
+
 ## 1.0.1
 
 - A show with one effect no longer says "1 effects"

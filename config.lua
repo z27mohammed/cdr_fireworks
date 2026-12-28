@@ -1,6 +1,6 @@
 Config = {}
 
--- Language of the interface: 'auto' follows the convar ox:locale (setr ox:locale "it"), or 'en', 'it', 'ar'
+-- Language of the interface: 'auto' follows the convar ox:locale (setr ox:locale "it"), or 'en', 'it', 'ar', 'de', 'fr', 'es', 'pt-br', 'tr', 'pl', 'nl'
 Config.Locale = 'auto'
 
 -- Command that opens the designer. The same command works in the server console, see README.

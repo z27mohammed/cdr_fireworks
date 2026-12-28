@@ -8,7 +8,7 @@ import { Timeline } from './timeline.js';
 import { figure } from './figures.js';
 import { play as sound } from './audio.js';
 import { clock, error, exact, poster, t } from './i18n.js';
-import { dateFields, evening, inWords, wall, withSeconds } from './dates.js';
+import { dateFields, decimal, evening, inWords, wall, withSeconds } from './dates.js';
 import { button, choice, closeDialogs, confirm, dialog, dialogOpen, field, fill, focusable, group, h, icon, iconButton, notice, select } from './ui.js';
 import { settingsForm } from './settings.js';
 import { shared } from './shared.js';
@@ -26,7 +26,7 @@ let view = 'design', placeAsked = null;
 let el = {}, sky, timeline, built = '';
 export const isOpen = () => !root.hidden;
 const fail = (r) => notice(error(r.err), true);
-const minutes = (s) => (s === 0 ? t('no_countdown') : s < 60 ? t('seconds_short', { n: s }) : t('minutes_short', { n: s / 60 }));
+const minutes = (s) => (s === 0 ? t('no_countdown') : s < 60 ? t('seconds_short', { n: s }) : t('minutes_short', { n: decimal(s / 60) }));
 const nameOf = (list, id) => list.find((x) => x.id === id)?.name ?? id;
 
 // playing ----------------------------------------------------------------------------
@@ -132,7 +132,7 @@ function inspector() {
           field(t('time'), timeInput(t('time'), () => editor.selection[0]?.[T], (ms) => editor.move(ms - editor.selection[0][T], 0))),
           field(t('track'), live(h('input', { type: 'number', min: 1, max: 8, class: 'num', onchange: (e) => { editor.move(0, Math.round(Number(e.target.value) || 1) - editor.selection[0][TRACK]); inspector(); } }), () => editor.selection[0]?.[TRACK] ?? 1))),
         air && slider(t('height'), HEIGHT, 20, 200, 1, (v) => t('metres', { n: v })),
-        slider(t('size'), SIZE, 0.3, 4, 0.1, (v) => v.toFixed(1)),
+        slider(t('size'), SIZE, 0.3, 4, 0.1, (v) => decimal(v, 1)),
         air && slider(t('lean'), ANGLE, -45, 45, 1, (v) => `${v}°`),
         tint ? group(t('colour'), swatches(() => editor.selection.find((c) => EFFECTS[c[EFFECT]].tint)?.[COLOUR], (c, key) => { editor.set(COLOUR, c, key); setBrush({ colour: c }); })) : h('p', { class: 'hint' }, t('fixed_colours')),
         h('div', { class: 'row tools' }, iconButton('twice', t('duplicate'), duplicate), iconButton('copy', t('copy'), () => editor.copy()), !one && iconButton('mirror', t('mirror'), () => editor.mirror()), iconButton('trash', t('delete'), () => editor.remove())),
@@ -365,7 +365,7 @@ function render() { listRunning(); if (view === 'design') rebuild(el.shows, list
 
 export function build() {
   el = {}; built = ''; lines.clear();
-  const snaps = [[0, t('snap_off')], ...[0.1, 0.25, 0.5, 1].map((n) => [n, t('seconds_short', { n })])];
+  const snaps = [[0, t('snap_off')], ...[0.1, 0.25, 0.5, 1].map((n) => [n, t('seconds_short', { n: decimal(n) })])];
   const tab = (id) => h('button', { type: 'button', 'data-view': id, onclick: () => show(id) }, t(`tab_${id}`));
   const shells = (kind) => h('div', { class: 'shells', role: 'group', 'aria-label': t(kind === 'air' ? 'in_the_sky' : 'from_ground') }, h('span', { class: 'label' }, t(kind === 'air' ? 'in_the_sky' : 'from_ground')), h('div', { class: 'strip' }, NAMES.filter((n) => EFFECTS[n].kind === kind).map(paletteCard)));
   const canvas = h('canvas', { class: 'sky', role: 'img', 'aria-label': t('title') });

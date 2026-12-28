@@ -6,6 +6,8 @@ import { group, h, select } from './ui.js';
 /** An owner may add a language file with a name that the browser does not know */
 function tag() { try { return language() === 'en' ? 'en-GB' : Intl.getCanonicalLocales(language())[0]; } catch { return 'en-GB'; } }
 const format = (options) => new Intl.DateTimeFormat(`${tag()}-u-ca-gregory-nu-latn`, { timeZone: 'UTC', hourCycle: 'h23', ...options });
+/** 0.25 or 0,25 */
+export const decimal = (n, digits = 0) => new Intl.NumberFormat(`${tag()}-u-nu-latn`, { minimumFractionDigits: digits }).format(n);
 const two = (n) => String(n).padStart(2, '0');
 /** 'YYYY-MM-DD HH:MM' as a number to count with */
 export const wall = (at) => Date.parse(`${at.replace(' ', 'T')}:00Z`);

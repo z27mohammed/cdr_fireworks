@@ -1,5 +1,5 @@
 # cdr_fireworks: free FiveM firework show designer with New Year countdown
-> **v1.0.1, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
+> **v1.1.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
 
 **[▶ Watch a show and build your own in the browser](https://z27mohammed.github.io/cedar-demos/fireworks/)**, nothing to install.
 
@@ -7,7 +7,9 @@
 
 A firework show designer for FiveM. Build a show on a timeline, watch the preview while you work, then start it for the whole server: at once, with a countdown, at a set time, or at midnight on New Year's Eve.
 
-Works on Qbox, QBCore, ESX and without a framework. No dependencies, no database. English, Italian and Arabic (right to left).
+Works on Qbox, QBCore, ESX and without a framework. No dependencies, no database. English, Italian, Arabic (right to left), German, French, Spanish, Brazilian Portuguese, Turkish, Polish and Dutch.
+
+German, French, Spanish, Brazilian Portuguese, Turkish, Polish and Dutch are new. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
 
 <p><img src=".github/media/designer.png" width="49%" alt="The designer: timeline, effects and live preview"> <img src=".github/media/arabic.png" width="49%" alt="The designer in Arabic, right to left"></p>
 
@@ -25,7 +27,7 @@ Works on Qbox, QBCore, ESX and without a framework. No dependencies, no database
    - a framework group listed in `Config.Groups` (default: `admin`, `superadmin`, `god`)
    - a job listed in `Config.Jobs`
 4. Set `Config.TimeZone` in `config.lua` to the zone of your players, for example `'Europe/Rome'`. Many rented servers run on UTC, and the New Year show is on by default. When the resource starts, the console prints the time of the next show.
-5. For another language: `setr ox:locale "it"` in `server.cfg`, or set `Config.Locale`. English, Italian and Arabic are included. For your own, copy `locales/en.json`, for example to `locales/fr.json`, and translate the texts.
+5. For another language: `setr ox:locale "it"` in `server.cfg`, or set `Config.Locale`. Included: `en`, `it`, `ar`, `de`, `fr`, `es`, `pt-br`, `tr`, `pl`, `nl`. For your own, copy `locales/en.json`, for example to `locales/sv.json`, and translate the texts.
 
 Type `/fireworks` in the game.
 
